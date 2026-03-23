@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>NGUYỄN THỊ KIM PHƯỢNG | Frontend Engineer</title>
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@700;800&amp;display=swap"
+        rel="stylesheet" />
+    <!-- Icons -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "error": "#ba1a1a",
+                        "secondary-container": "#d5e3fc",
+                        "secondary": "#515f74",
+                        "primary": "#004ac6",
+                        "on-tertiary-fixed-variant": "#7d2d00",
+                        "on-secondary-fixed": "#0d1c2e",
+                        "surface": "#f8f9fa",
+                        "outline": "#737686",
+                        "tertiary-fixed-dim": "#ffb596",
+                        "on-tertiary-container": "#ffede6",
+                        "outline-variant": "#c3c6d7",
+                        "on-error": "#ffffff",
+                        "on-surface": "#191c1d",
+                        "secondary-fixed-dim": "#b9c7df",
+                        "on-surface-variant": "#434655",
+                        "surface-bright": "#f8f9fa",
+                        "surface-variant": "#e1e3e4",
+                        "surface-dim": "#d9dadb",
+                        "on-primary-container": "#eeefff",
+                        "secondary-fixed": "#d5e3fc",
+                        "primary-fixed": "#dbe1ff",
+                        "inverse-on-surface": "#f0f1f2",
+                        "surface-tint": "#0053db",
+                        "surface-container-lowest": "#ffffff",
+                        "on-error-container": "#93000a",
+                        "on-background": "#191c1d",
+                        "tertiary-container": "#bc4800",
+                        "background": "#f8f9fa",
+                        "primary-fixed-dim": "#b4c5ff",
+                        "inverse-primary": "#b4c5ff",
+                        "tertiary": "#943700",
+                        "on-primary-fixed": "#00174b",
+                        "surface-container-low": "#f3f4f5",
+                        "on-secondary-fixed-variant": "#3a485b",
+                        "inverse-surface": "#2e3132",
+                        "surface-container": "#edeeef",
+                        "on-primary-fixed-variant": "#003ea8",
+                        "primary-container": "#2563eb",
+                        "surface-container-highest": "#e1e3e4",
+                        "tertiary-fixed": "#ffdbcd",
+                        "on-tertiary-fixed": "#360f00",
+                        "on-tertiary": "#ffffff",
+                        "on-secondary": "#ffffff",
+                        "surface-container-high": "#e7e8e9",
+                        "error-container": "#ffdad6",
+                        "on-secondary-container": "#57657a",
+                        "on-primary": "#ffffff"
+                    },
+                    fontFamily: {
+                        "headline": ["Manrope", "sans-serif"],
+                        "body": ["Inter", "sans-serif"],
+                        "label": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem" },
+                },
+            },
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        h1,
+        h2,
+        h3 {
+            font-family: 'Manrope', sans-serif;
+        }
+    </style>
+</head>
+
+<body class="bg-surface text-on-surface selection:bg-primary-fixed selection:text-on-primary-fixed">
+    <!-- TopNavBar -->
+    <nav
+        class="sticky top-0 z-50 w-full bg-white/80 dark:bg-slate-950/80 backdrop-blur-md shadow-sm dark:shadow-none tonal-shift bg-slate-50/50 dark:bg-slate-900/50">
+        <div class="flex items-center justify-between px-8 py-4 max-w-[960px] mx-auto">
+            <span class="text-xl font-bold tracking-tighter text-slate-900 dark:text-slate-50">DevArchitect</span>
+            <div class="hidden md:flex gap-8 font-manrope font-semibold tracking-tight">
+                <a class="text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 transition-colors"
+                    href="#experience">Experience</a>
+                <a class="text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 transition-colors"
+                    href="#projects">Projects</a>
+                <a class="text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 transition-colors"
+                    href="#skills">Skills</a>
+                <a class="text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 transition-colors"
+                    href="#education">Education</a>
+            </div>
+            <div class="flex items-center gap-4">
+                <a class="text-blue-600 dark:text-blue-400 font-semibold"
+                    href="mailto:kimphuongnt.dev@gmail.com">Contact</a>
+                <span class="material-symbols-outlined text-on-surface-variant">terminal</span>
+            </div>
+        </div>
+    </nav>
+    <main class="max-w-[960px] mx-auto px-6 py-12 md:py-24 space-y-24">
+        <!-- Hero Section -->
+        <header class="flex flex-col md:flex-row gap-12 items-start justify-between">
+            <div class="flex-1 space-y-8">
+                <div class="space-y-4">
+                    <h1 class="text-5xl md:text-7xl font-extrabold tracking-tight text-on-surface">NGUYỄN THỊ KIM PHƯỢNG
+                    </h1>
+                    <p class="text-2xl font-medium text-primary">Frontend Engineer</p>
+                    <p class="text-xl text-on-surface-variant leading-relaxed max-w-xl">
+                        Building real-time, event-driven user interfaces for production systems.
+                    </p>
+                </div>
+                <div class="flex flex-wrap gap-4">
+                    <a href="#projects" class="bg-primary-container text-on-primary px-8 py-3 rounded-lg font-semibold hover:opacity-90 transition-opacity flex items-center gap-2">
+                        View Projects
+                    </a>
+                    <a href="./Phuong-Nguyen-CV.pdf" download
+                        class="bg-surface-container-high text-on-surface px-8 py-3 rounded-lg font-semibold hover:bg-surface-container-highest transition-colors inline-block">
+                        Download CV
+                    </a>
+                </div>
+                <div class="flex flex-wrap gap-6 pt-4 text-sm font-medium text-on-surface-variant">
+                    <a class="flex items-center gap-2 hover:text-primary transition-colors"
+                        href="mailto:kimphuongnt.dev@gmail.com">
+                        <span class="material-symbols-outlined text-[18px]">mail</span> kimphuongnt.dev@gmail.com
+                    </a>
+                    <span class="flex items-center gap-2">
+                        <span class="material-symbols-outlined text-[18px]">call</span> +84 582 498 694
+                    </span>
+                    <a class="flex items-center gap-2 hover:text-primary transition-colors"
+                        href="https://github.com/kimphuongnt" target="_blank">
+                        <span class="material-symbols-outlined text-[18px]">code</span> github.com/kimphuongnt
+                    </a>
+                </div>
+            </div>
+        </header>
+        <!-- Summary -->
+        <section class="bg-surface-container-low p-8 md:p-12 rounded-xl border-l-4 border-primary">
+            <p class="text-lg md:text-xl text-on-surface leading-relaxed italic">
+                A disciplined Frontend Engineer focused on crafting high-performance, real-time distributed interfaces.
+                Specialized in Quality Management Systems (QMS) and scalable web architectures, bringing technical rigor
+                and architectural clarity to every line of code.
+            </p>
+        </section>
+        <!-- Experience Section -->
+        <section class="space-y-12" id="experience">
+            <div class="space-y-2">
+                <span class="label-md uppercase tracking-[0.05em] text-primary font-bold">Experience</span>
+                <h2 class="text-3xl font-bold tracking-tight">Professional Journey</h2>
+            </div>
+            <div class="relative space-y-8">
+                <!-- Timeline Line -->
+                <div class="absolute left-[11px] top-4 bottom-4 w-px bg-outline-variant opacity-30"></div>
+                <!-- Role 1 -->
+                <div class="relative pl-10 space-y-4">
+                    <div
+                        class="absolute left-0 top-1.5 w-[23px] h-[23px] rounded-full bg-primary-container ring-4 ring-surface">
+                    </div>
+                    <div>
+                        <div class="flex flex-col md:flex-row md:items-center justify-between gap-2">
+                            <h3 class="text-xl font-bold">Frontend Engineer</h3>
+                            <span
+                                class="text-sm font-semibold px-3 py-1 bg-secondary-container text-on-secondary-container rounded-full">FPT
+                                IS</span>
+                        </div>
+                        <p class="text-sm text-outline font-medium">Present</p>
+                    </div>
+                    <ul class="space-y-3 text-on-surface-variant list-disc pl-4 leading-relaxed">
+                        <li>Architecting event-driven user interfaces using modern state management for production-grade
+                            QMS.</li>
+                        <li>Optimizing real-time data flow and WebSocket integrations for high-frequency dashboard
+                            updates.</li>
+                        <li>Collaborating in a cross-functional Agile team to deliver scalable enterprise solutions.
+                        </li>
+                    </ul>
+                </div>
+                <!-- Role 2 -->
+                <div class="relative pl-10 space-y-4 opacity-80">
+                    <div
+                        class="absolute left-0 top-1.5 w-[23px] h-[23px] rounded-full bg-outline-variant ring-4 ring-surface">
+                    </div>
+                    <div>
+                        <div class="flex flex-col md:flex-row md:items-center justify-between gap-2">
+                            <h3 class="text-xl font-bold text-on-surface-variant">Fullstack Intern</h3>
+                            <span
+                                class="text-sm font-semibold px-3 py-1 bg-surface-container-high text-on-surface-variant rounded-full">FPT
+                                IS</span>
+                        </div>
+                        <p class="text-sm text-outline font-medium">Past Tenure</p>
+                    </div>
+                    <ul class="space-y-3 text-on-surface-variant list-disc pl-4 leading-relaxed">
+                        <li>Developed responsive web components and supported backend API integration for internal
+                            tools.</li>
+                        <li>Assisted in building database schemas and microservices for small-scale applications.</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+        <!-- Projects Section -->
+        <section class="space-y-12" id="projects">
+            <div class="space-y-2">
+                <span class="label-md uppercase tracking-[0.05em] text-primary font-bold">Portfolio</span>
+                <h2 class="text-3xl font-bold tracking-tight">Featured Projects</h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div
+                    class="group bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+                    <div
+                        class="h-48 relative overflow-hidden bg-gradient-to-br from-blue-600 to-cyan-400 flex items-center justify-center">
+                        <div class="group-hover:scale-110 transition-transform duration-500 flex flex-col items-center">
+                            <span class="material-symbols-outlined text-white text-6xl opacity-90">local_pharmacy</span>
+                        </div>
+                    </div>
+                    <div class="p-8 space-y-4">
+                        <div class="flex flex-col md:flex-row md:items-start justify-between gap-2">
+                            <h3 class="text-xl font-bold">Pharmacy Management System</h3>
+                            <span
+                                class="text-xs font-semibold px-2 py-1 bg-secondary-container text-on-secondary-container rounded-full whitespace-nowrap mt-1 md:mt-0">Team
+                                Lead</span>
+                        </div>
+                        <ul class="text-on-surface-variant leading-relaxed text-sm list-disc pl-4 space-y-2">
+                            <li>Designed system architecture.</li>
+                            <li>Built backend with NestJS.</li>
+                            <li>Managed inventory and orders.</li>
+                            <li>Used PostgreSQL + Railway.</li>
+                        </ul>
+                        <div class="flex flex-wrap gap-2 pt-2">
+                            <span
+                                class="px-2 py-1 bg-surface-container text-on-surface-variant text-[10px] font-bold rounded uppercase tracking-wider">NestJS</span>
+                            <span
+                                class="px-2 py-1 bg-surface-container text-on-surface-variant text-[10px] font-bold rounded uppercase tracking-wider">PostgreSQL</span>
+                            <span
+                                class="px-2 py-1 bg-surface-container text-on-surface-variant text-[10px] font-bold rounded uppercase tracking-wider">Railway</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div
+                    class="group bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm hover:shadow-md transition-shadow">
+                    <div
+                        class="h-48 relative overflow-hidden bg-gradient-to-br from-purple-600 to-pink-500 flex items-center justify-center">
+                        <div class="group-hover:scale-110 transition-transform duration-500 flex flex-col items-center">
+                            <span
+                                class="material-symbols-outlined text-white text-6xl opacity-90">shopping_cart_checkout</span>
+                        </div>
+                    </div>
+                    <div class="p-8 space-y-4">
+                        <div class="flex flex-col md:flex-row md:items-start justify-between gap-2">
+                            <h3 class="text-xl font-bold">E-commerce Platform</h3>
+                            <span
+                                class="text-xs font-semibold px-2 py-1 bg-surface-container-high text-on-surface-variant rounded-full whitespace-nowrap mt-1 md:mt-0">Frontend</span>
+                        </div>
+                        <ul class="text-on-surface-variant leading-relaxed text-sm list-disc pl-4 space-y-2">
+                            <li>Built UI with ReactJS.</li>
+                            <li>Developed store configuration features.</li>
+                            <li>Implemented product and order flows.</li>
+                        </ul>
+                        <div class="flex flex-wrap gap-2 pt-2">
+                            <span
+                                class="px-2 py-1 bg-surface-container text-on-surface-variant text-[10px] font-bold rounded uppercase tracking-wider">ReactJS</span>
+                            <span
+                                class="px-2 py-1 bg-surface-container text-on-surface-variant text-[10px] font-bold rounded uppercase tracking-wider">Store
+                                Config</span>
+                            <span
+                                class="px-2 py-1 bg-surface-container text-on-surface-variant text-[10px] font-bold rounded uppercase tracking-wider">UI
+                                Flow</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Skills Section -->
+        <section class="space-y-12" id="skills">
+            <div class="space-y-2">
+                <span class="label-md uppercase tracking-[0.05em] text-primary font-bold">Expertise</span>
+                <h2 class="text-3xl font-bold tracking-tight">Technical Proficiency</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-12 gap-y-10">
+                <!-- Group 1 -->
+                <div class="space-y-4">
+                    <h4 class="text-xs font-bold uppercase tracking-widest text-outline">Frontend Engineering</h4>
+                    <div class="flex flex-wrap gap-2">
+                        <span
+                            class="px-3 py-1 bg-secondary-container text-on-secondary-container rounded-full text-xs font-semibold">React</span>
+                        <span
+                            class="px-3 py-1 bg-secondary-container text-on-secondary-container rounded-full text-xs font-semibold">Vue.js</span>
+                        <span
+                            class="px-3 py-1 bg-secondary-container text-on-secondary-container rounded-full text-xs font-semibold">Next.js</span>
+                        <span
+                            class="px-3 py-1 bg-secondary-container text-on-secondary-container rounded-full text-xs font-semibold">Tailwind
+                            CSS</span>
+                    </div>
+                </div>
+                <!-- Group 2 -->
+                <div class="space-y-4">
+                    <h4 class="text-xs font-bold uppercase tracking-widest text-outline">Real-time &amp; State</h4>
+                    <div class="flex flex-wrap gap-2">
+                        <span
+                            class="px-3 py-1 bg-secondary-container text-on-secondary-container rounded-full text-xs font-semibold">Redux
+                            Toolkit</span>
+                        <span
+                            class="px-3 py-1 bg-secondary-container text-on-secondary-container rounded-full text-xs font-semibold">Zustand</span>
+                        <span
+                            class="px-3 py-1 bg-secondary-container text-on-secondary-container rounded-full text-xs font-semibold">WebSockets</span>
+                        <span
+                            class="px-3 py-1 bg-secondary-container text-on-secondary-container rounded-full text-xs font-semibold">TanStack
+                            Query</span>
+                    </div>
+                </div>
+                <!-- Group 3 -->
+                <div class="space-y-4">
+                    <h4 class="text-xs font-bold uppercase tracking-widest text-outline">API &amp; Integration</h4>
+                    <div class="flex flex-wrap gap-2">
+                        <span
+                            class="px-3 py-1 bg-secondary-container text-on-secondary-container rounded-full text-xs font-semibold">RESTful
+                            APIs</span>
+                        <span
+                            class="px-3 py-1 bg-secondary-container text-on-secondary-container rounded-full text-xs font-semibold">GraphQL</span>
+                        <span
+                            class="px-3 py-1 bg-secondary-container text-on-secondary-container rounded-full text-xs font-semibold">Axios</span>
+                    </div>
+                </div>
+                <!-- Group 4 -->
+                <div class="space-y-4">
+                    <h4 class="text-xs font-bold uppercase tracking-widest text-outline">Backend &amp; Database</h4>
+                    <div class="flex flex-wrap gap-2">
+                        <span
+                            class="px-3 py-1 bg-secondary-container text-on-secondary-container rounded-full text-xs font-semibold">Node.js</span>
+                        <span
+                            class="px-3 py-1 bg-secondary-container text-on-secondary-container rounded-full text-xs font-semibold">Express</span>
+                        <span
+                            class="px-3 py-1 bg-secondary-container text-on-secondary-container rounded-full text-xs font-semibold">PostgreSQL</span>
+                        <span
+                            class="px-3 py-1 bg-secondary-container text-on-secondary-container rounded-full text-xs font-semibold">MongoDB</span>
+                    </div>
+                </div>
+                <!-- Group 5 -->
+                <div class="space-y-4">
+                    <h4 class="text-xs font-bold uppercase tracking-widest text-outline">Core Engineering</h4>
+                    <div class="flex flex-wrap gap-2">
+                        <span
+                            class="px-3 py-1 bg-secondary-container text-on-secondary-container rounded-full text-xs font-semibold">Data
+                            Structures</span>
+                        <span
+                            class="px-3 py-1 bg-secondary-container text-on-secondary-container rounded-full text-xs font-semibold">System
+                            Design</span>
+                        <span
+                            class="px-3 py-1 bg-secondary-container text-on-secondary-container rounded-full text-xs font-semibold">CI/CD</span>
+                        <span
+                            class="px-3 py-1 bg-secondary-container text-on-secondary-container rounded-full text-xs font-semibold">Unit
+                            Testing</span>
+                    </div>
+                </div>
+                <!-- Group 6 -->
+                <div class="space-y-4">
+                    <h4 class="text-xs font-bold uppercase tracking-widest text-outline">Tools</h4>
+                    <div class="flex flex-wrap gap-2">
+                        <span
+                            class="px-3 py-1 bg-secondary-container text-on-secondary-container rounded-full text-xs font-semibold">Git/GitHub</span>
+                        <span
+                            class="px-3 py-1 bg-secondary-container text-on-secondary-container rounded-full text-xs font-semibold">Docker</span>
+                        <span
+                            class="px-3 py-1 bg-secondary-container text-on-secondary-container rounded-full text-xs font-semibold">Postman</span>
+                        <span
+                            class="px-3 py-1 bg-secondary-container text-on-secondary-container rounded-full text-xs font-semibold">Figma</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Education & Credentials -->
+        <section class="space-y-12" id="education">
+            <div class="space-y-2">
+                <span class="label-md uppercase tracking-[0.05em] text-primary font-bold">Education</span>
+                <h2 class="text-3xl font-bold tracking-tight">Academic Foundations</h2>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="p-8 bg-surface-container-lowest rounded-xl border border-outline-variant/10 shadow-sm">
+                    <div class="flex items-start gap-4">
+                        <span
+                            class="material-symbols-outlined text-primary p-2 bg-primary-fixed rounded-lg">school</span>
+                        <div class="space-y-1">
+                            <h3 class="text-lg font-bold leading-tight">Bachelor of Information Technology</h3>
+                            <p class="text-on-surface-variant text-sm">HCMC University of Industry and Trade</p>
+                            <p class="text-primary font-semibold text-sm pt-2">GPA 3.2 / 4.0</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="p-8 bg-surface-container-lowest rounded-xl border border-outline-variant/10 shadow-sm">
+                    <div class="flex items-start gap-4">
+                        <span
+                            class="material-symbols-outlined text-primary p-2 bg-primary-fixed rounded-lg">verified</span>
+                        <div class="space-y-1">
+                            <h3 class="text-lg font-bold leading-tight">TOEIC Certification</h3>
+                            <p class="text-on-surface-variant text-sm">International Communication English</p>
+                            <p class="text-primary font-semibold text-sm pt-2">Score: 500+</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer class="w-full py-12 bg-slate-50 dark:bg-slate-900 mt-24">
+        <div
+            class="flex flex-col md:flex-row justify-between items-center px-8 max-w-7xl mx-auto gap-4 font-inter text-sm tracking-wide">
+            <span class="text-slate-500 dark:text-slate-400">© 2024 Precision Architect. Built with Rigor.</span>
+            <div class="flex gap-8">
+                <a class="text-slate-500 dark:text-slate-400 hover:text-blue-500 dark:hover:text-blue-300 transition-colors"
+                    href="#">GitHub</a>
+                <a class="text-slate-500 dark:text-slate-400 hover:text-blue-500 dark:hover:text-blue-300 transition-colors"
+                    href="#">LinkedIn</a>
+                <a class="text-slate-500 dark:text-slate-400 hover:text-blue-500 dark:hover:text-blue-300 transition-colors"
+                    href="#">Source</a>
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>
